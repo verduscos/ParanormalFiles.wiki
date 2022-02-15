@@ -17,7 +17,7 @@
 | date| VARCHAR(15) | not null |
 | location| VARCHAR(50) |  |
 | title | VARCHAR(100) | not null |
-| description | VARCHAR(2000) | |
+| description | VARCHAR(2000) | not null |
 | category| VARCHAR(50) | not null |
 | created_at | TIMESTAMP       | not null              |
 | updated_at | TIMESTAMP | not null |
