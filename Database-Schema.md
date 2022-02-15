@@ -6,7 +6,6 @@
 | email          | VARCHAR(255)| not null, unique|
 | hashed_password | VARBINARY | not null |
 | profile_picture_url | TEXT |                       |
-| location| VARCHAR(50) |  |
 | created_at      | TIMESTAMP      | not null              |
 | updated_at      | TIMESTAMP      | not null              |
 
@@ -16,6 +15,7 @@
 | id          | INTEGER     | primary key, not null |
 | user_id      | INTEGER     | foreign key, not null |
 | date| VARCHAR(15) | not null |
+| location| VARCHAR(50) |  |
 | title | VARCHAR(100) | not null |
 | description | VARCHAR(2000) | |
 | category| VARCHAR(50) | not null |
@@ -29,7 +29,6 @@
 | user_id      | INTEGER     | foreign key, not null |
 | sighting_id| INTEGER | foreign key, not null |
 | comment| VARCHAR(1000) | not null |
-| description | VARCHAR(2000) | |
 | created_at | TIMESTAMP       | not null              |
 | updated_at | TIMESTAMP | not null |
 
