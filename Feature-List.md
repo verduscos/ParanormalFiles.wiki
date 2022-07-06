@@ -15,9 +15,6 @@
 * Registered users can delete their own bookmarks.
 * Registered users can view their bookmarked sightings.
 
-## Topics/Categories
-* All users can filter sightings by category.
-
-## Search(not sure if those falls under topics/categories)
-* All users can search sightings by keyword(s).
+## Search
+* All users can search sightings by title, author, or sighting content using any keyword(s).
 
