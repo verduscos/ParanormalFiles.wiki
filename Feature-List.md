@@ -10,10 +10,10 @@
 * Registered users can delete their own comments.
 * All users can view comments under any sighting.
 
-## Likes
-* Registered users can like a sighting.
-* Registered users can delete their own likes.
-* All users can view likes under any sighting.
+## Bookmarks
+* Registered users can bookmark a sighting.
+* Registered users can delete their own bookmarks.
+* Registered users can view their bookmarked sightings.
 
 ## Topics/Categories
 * All users can filter sightings by category.
